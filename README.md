@@ -30,7 +30,7 @@ O Sabor Financeiro olha pra frente. A gente pega renda, dívida, patrimônio, me
 - **Metas com curva de progresso.** Cada aporte registrado e o avanço desenhado até o objetivo.
 - **Simuladores e calculadoras.** Financiamento, juros compostos, CLT ou PJ, reserva, independência financeira, e mais.
 - **Fechar o mês.** Uma prévia semanal do que dá pra usar sem comprometer o que vem pela frente.
-- **Sem conectar banco.** Você lança o macro no seu ritmo. Nada de rastrear centavo nem entregar login.
+- **No seu ritmo.** Você lança o macro que importa, mês a mês, sem virar planilha de centavo.
 
 ## Para quem é
 
