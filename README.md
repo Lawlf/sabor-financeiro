@@ -39,9 +39,13 @@ O Sabor Financeiro olha pra frente. A gente pega renda, dívida, patrimônio, me
 - **MEI e ME solo** que mistura conta da pessoa com a do negócio e quer separar a direção das duas.
 - Quem já testou app de gasto, cansou de anotar centavo e quer a foto macro que importa.
 
-## Como a gente se sustenta
+## Planos
 
-Plano gratuito de verdade e um Pro simples, dito na cara. A gente não vende o seu dado. Servidores no Brasil, tudo criptografado e dentro da LGPD.
+No Free você monta o quadro inteiro: dívida, renda e patrimônio ilimitados, o painel do mês, quanto os juros custam somando tudo e a data em que cada dívida zera no ritmo atual.
+
+O Pro abre justamente o que olha pra frente: o plano de saída mês a mês até a última parcela, o histórico que faz a renda que sobe e desce ter sentido junta, o acompanhamento de investimentos e os avisos no celular. R$ 19,90 no mês, e o Free segue de graça pra sempre.
+
+A gente não vende o seu dado. Servidores no Brasil, criptografado e dentro da LGPD.
 
 ## Acesse
 
