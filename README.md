@@ -1,0 +1,64 @@
+<div align="center">
+
+<img src="assets/raposa-orgulhosa.png" width="200" alt="Raposa do Sabor Financeiro" />
+
+# Sabor Financeiro
+
+**Banco mostra saldo. Sabor mostra seu avanço.**
+
+[**saborfinanceiro.com.br**](https://www.saborfinanceiro.com.br) · [Contato](mailto:contato@saborfinanceiro.com.br)
+
+</div>
+
+---
+
+## O que é
+
+<img align="right" width="180" src="assets/raposa-apontando.png" alt="" />
+
+Todo app de dinheiro olha pra trás. Mostra o que você já gastou, o extrato do mês que passou, o saldo de agora.
+
+O Sabor Financeiro olha pra frente. A gente pega renda, dívida, patrimônio, metas e compromissos e mostra pra onde suas decisões de hoje estão te levando.
+
+É a visão que uma empresa tem de si mesma, agora do tamanho de uma pessoa. Macro, mês a mês. Sem microgerenciar cada PIX, cada café. A gente é copiloto, não juiz: clareza e direção, sem medo nem culpa.
+
+## Recursos
+
+- **Um painel só.** Patrimônio, dívida e renda juntos, mês a mês, no mesmo lugar.
+- **Projeção de dívida.** Em que mês ela zera no ritmo atual e quanto os juros pesam nesse caminho.
+- **Timeline do dinheiro.** A linha do tempo do seu patrimônio e dos seus compromissos, à vista.
+- **Metas com curva de progresso.** Cada aporte registrado e o avanço desenhado até o objetivo.
+- **Simuladores e calculadoras.** Financiamento, juros compostos, CLT ou PJ, reserva, independência financeira, e mais.
+- **Fechar o mês.** Uma prévia semanal do que dá pra usar sem comprometer o que vem pela frente.
+- **Sem conectar banco.** Você lança o macro no seu ritmo. Nada de rastrear centavo nem entregar login.
+
+## Para quem é
+
+- **Autônomo e freelancer** de renda irregular, um mês cheio, outro curto, que precisa enxergar o ano inteiro, não só a semana.
+- **CLT** que quer ver salário, dívida e patrimônio como um sistema só.
+- **MEI e ME solo** que mistura conta da pessoa com a do negócio e quer separar a direção das duas.
+- Quem já testou app de gasto, cansou de anotar centavo e quer a foto macro que importa.
+
+## Como a gente se sustenta
+
+Plano gratuito de verdade e um Pro simples, dito na cara. A gente não vende o seu dado. Servidores no Brasil, tudo criptografado e dentro da LGPD.
+
+## Acesse
+
+<div align="center">
+
+<img src="assets/raposa-celebrando.png" width="170" alt="" />
+
+Comece pelo site, sem cartão e sem pegadinha.
+
+### [saborfinanceiro.com.br](https://www.saborfinanceiro.com.br)
+
+</div>
+
+---
+
+<div align="center">
+
+Feito no Brasil, para o dinheiro do brasileiro. © Sabor Financeiro.
+
+</div>
