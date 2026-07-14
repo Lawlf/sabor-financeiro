@@ -53,6 +53,8 @@ Comece pelo site, sem cartão e sem pegadinha.
 
 ### [saborfinanceiro.com.br](https://www.saborfinanceiro.com.br)
 
+No Android, também na [**Google Play**](https://play.google.com/store/apps/details?id=br.com.saborfinanceiro.twa).
+
 </div>
 
 ---
